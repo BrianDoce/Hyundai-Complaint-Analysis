@@ -1,19 +1,19 @@
 {
-  "run_utc": "2026-12-01T00:34:58Z",
-  "data_through": "2026-11-24",
-  "complaints": 321330,
+  "run_utc": "2026-12-08T00:56:35Z",
+  "data_through": "2026-12-03",
+  "complaints": 321952,
   "recall_campaigns": 1554,
   "investigations": 372,
   "alert_months": [
-    "2026-11",
-    "2026-10"
+    "2026-12",
+    "2026-11"
   ],
-  "n_alerts": 6,
+  "n_alerts": 7,
   "backtest": {
     "recall_events": 3461,
-    "eligible_events": 2252,
+    "eligible_events": 2255,
     "flagged_events": 228,
-    "flagged_share": 0.1012,
+    "flagged_share": 0.1011,
     "median_lead_weeks": 30.4
   },
   "thresholds": {

@@ -1,7 +1,7 @@
 {
-  "run_utc": "2026-12-08T00:56:35Z",
-  "data_through": "2026-12-03",
-  "complaints": 321952,
+  "run_utc": "2026-12-15T09:03:53Z",
+  "data_through": "2026-12-10",
+  "complaints": 322467,
   "recall_campaigns": 1554,
   "investigations": 372,
   "alert_months": [
@@ -11,7 +11,7 @@
   "n_alerts": 7,
   "backtest": {
     "recall_events": 3461,
-    "eligible_events": 2255,
+    "eligible_events": 2256,
     "flagged_events": 228,
     "flagged_share": 0.1011,
     "median_lead_weeks": 30.4
